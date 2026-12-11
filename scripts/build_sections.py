@@ -95,9 +95,6 @@ def hero(t: dict) -> str:
             f'<text x="{mx:.1f}" y="{h - 44}" font-size="13" fill="{t["body"]}">{esc(val)}</text></g>'
         )
         mx -= 36
-    o.append(
-        f'<line class="draw" style="animation-delay:{after - .4:.2f}s" x1="{PAD}" y1="{h - 12}" x2="{W - PAD}" y2="{h - 12}" stroke="{t["body"]}"/>'
-    )
     o.append("</svg>")
     return "\n".join(o)
 
