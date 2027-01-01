@@ -17,19 +17,19 @@
 
 <g class="fade" style="animation-delay:0.00s"><line x1="48" y1="39.5" x2="72" y2="39.5" stroke="#a8a49b"/><text x="84" y="44" font-size="13" fill="#f2f0ea"><tspan font-weight="600" letter-spacing="1.8">ACTIVITY</tspan><tspan dx="8" letter-spacing=".4" fill="#918d84">/ GitHub in numbers</tspan></text></g>
 <line x1="48" y1="84" x2="852" y2="84" stroke="#f2f0ea" class="draw"/>
-<g class="up" style="animation-delay:0.10s"><text x="48.0" y="114" font-size="12" fill="#918d84">Commits</text><text x="48.0" y="172" fill="#f2f0ea"><tspan font-size="52" font-weight="700" letter-spacing="-1.5">2,503</tspan><tspan dx="6" font-size="14" fill="#a8a49b">commits</tspan></text><text x="48.0" y="198" font-size="12" fill="#918d84">since 2024</text></g>
+<g class="up" style="animation-delay:0.10s"><text x="48.0" y="114" font-size="12" fill="#918d84">Commits</text><text x="48.0" y="172" fill="#f2f0ea"><tspan font-size="52" font-weight="700" letter-spacing="-1.5">2,513</tspan><tspan dx="6" font-size="14" fill="#a8a49b">commits</tspan></text><text x="48.0" y="198" font-size="12" fill="#918d84">since 2024</text></g>
 <g class="up" style="animation-delay:0.18s"><text x="336.0" y="114" font-size="12" fill="#918d84">Repositories</text><text x="336.0" y="172" fill="#f2f0ea"><tspan font-size="52" font-weight="700" letter-spacing="-1.5">53</tspan><tspan dx="6" font-size="14" fill="#a8a49b">repos</tspan></text><text x="336.0" y="198" font-size="12" fill="#918d84">owned, non-fork</text></g>
 <line x1="316.0" y1="100" x2="316.0" y2="204" stroke="#302e29"/>
-<g class="up" style="animation-delay:0.26s"><text x="604.0" y="114" font-size="12" fill="#918d84">Longest streak</text><text x="604.0" y="172" fill="#f2f0ea"><tspan font-size="52" font-weight="700" letter-spacing="-1.5">16</tspan><tspan dx="6" font-size="14" fill="#a8a49b">days</tspan></text><text x="604.0" y="198" font-size="12" fill="#918d84">current 1 days</text></g>
+<g class="up" style="animation-delay:0.26s"><text x="604.0" y="114" font-size="12" fill="#918d84">Longest streak</text><text x="604.0" y="172" fill="#f2f0ea"><tspan font-size="52" font-weight="700" letter-spacing="-1.5">16</tspan><tspan dx="6" font-size="14" fill="#a8a49b">days</tspan></text><text x="604.0" y="198" font-size="12" fill="#918d84">current 2 days</text></g>
 <line x1="584.0" y1="100" x2="584.0" y2="204" stroke="#302e29"/>
 <line x1="48" y1="220" x2="852" y2="220" stroke="#302e29"/>
 <text x="48" y="258" font-size="12" font-weight="600" letter-spacing="1.6" fill="#a8a49b">COMMITS BY YEAR</text>
 <text x="48" y="287" class="mono" font-size="12" fill="#918d84">2024</text><rect x="118" y="279" width="664" height="6" fill="#1e1d1a"/><rect class="draw" style="animation-delay:0.30s" x="118" y="279" width="2.0" height="6" fill="#ff4d1c"/><text x="852" y="287" text-anchor="end" class="mono" font-size="12" fill="#f2f0ea">3</text>
 <text x="48" y="311" class="mono" font-size="12" fill="#918d84">2025</text><rect x="118" y="303" width="664" height="6" fill="#1e1d1a"/><rect class="draw" style="animation-delay:0.40s" x="118" y="303" width="87.8" height="6" fill="#ff4d1c"/><text x="852" y="311" text-anchor="end" class="mono" font-size="12" fill="#f2f0ea">292</text>
 <text x="48" y="335" class="mono" font-size="12" fill="#918d84">2026</text><rect x="118" y="327" width="664" height="6" fill="#1e1d1a"/><rect class="draw" style="animation-delay:0.50s" x="118" y="327" width="664.0" height="6" fill="#ff4d1c"/><text x="852" y="335" text-anchor="end" class="mono" font-size="12" fill="#f2f0ea">2,208</text>
-<text x="48" y="359" class="mono" font-size="12" fill="#918d84">2027</text><rect x="118" y="351" width="664" height="6" fill="#1e1d1a"/><rect class="draw" style="animation-delay:0.60s" x="118" y="351" width="2.0" height="6" fill="#ff4d1c"/><text x="852" y="359" text-anchor="end" class="mono" font-size="12" fill="#f2f0ea">0</text>
+<text x="48" y="359" class="mono" font-size="12" fill="#918d84">2027</text><rect x="118" y="351" width="664" height="6" fill="#1e1d1a"/><rect class="draw" style="animation-delay:0.60s" x="118" y="351" width="3.0" height="6" fill="#ff4d1c"/><text x="852" y="359" text-anchor="end" class="mono" font-size="12" fill="#f2f0ea">10</text>
 <text x="48" y="418" font-size="12" font-weight="600" letter-spacing="1.6" fill="#a8a49b">LAST 12 MONTHS</text>
-<text x="852" y="418" text-anchor="end" font-size="12" fill="#918d84"><tspan font-weight="700" fill="#f2f0ea">2,273</tspan> contributions</text>
+<text x="852" y="418" text-anchor="end" font-size="12" fill="#918d84"><tspan font-weight="700" fill="#f2f0ea">2,283</tspan> contributions</text>
 <rect class="fade" style="animation-delay:0.000s" x="78" y="450" width="12" height="12" fill="#1e1d1a" stroke="#302e29" stroke-width=".5"><title>2025-12-28: 0</title></rect>
 <rect class="fade" style="animation-delay:0.000s" x="78" y="465" width="12" height="12" fill="#1e1d1a" stroke="#302e29" stroke-width=".5"><title>2025-12-29: 0</title></rect>
 <rect class="fade" style="animation-delay:0.000s" x="78" y="480" width="12" height="12" fill="#1e1d1a" stroke="#302e29" stroke-width=".5"><title>2025-12-30: 0</title></rect>
@@ -411,18 +411,19 @@
 <rect class="fade" style="animation-delay:0.624s" x="858" y="480" width="12" height="12" fill="#ff4d1c" fill-opacity="0.25"><title>2026-12-29: 1</title></rect>
 <rect class="fade" style="animation-delay:0.624s" x="858" y="495" width="12" height="12" fill="#1e1d1a" stroke="#302e29" stroke-width=".5"><title>2026-12-30: 0</title></rect>
 <rect class="fade" style="animation-delay:0.624s" x="858" y="510" width="12" height="12" fill="#ff4d1c" fill-opacity="0.25"><title>2026-12-31: 17</title></rect>
+<rect class="fade" style="animation-delay:0.624s" x="858" y="525" width="12" height="12" fill="#ff4d1c" fill-opacity="0.25"><title>2027-01-01: 10</title></rect>
 <text x="48" y="475" font-size="10" fill="#918d84">Mon</text>
 <text x="48" y="505" font-size="10" fill="#918d84">Wed</text>
 <text x="48" y="535" font-size="10" fill="#918d84">Fri</text>
 <text x="48" y="587" font-size="12" font-weight="600" letter-spacing="1.6" fill="#a8a49b">LANGUAGES</text>
 <clipPath id="lb"><rect x="48" y="605" width="804" height="8"/></clipPath><g clip-path="url(#lb)">
-<rect class="draw" style="animation-delay:0.20s" x="48.00" y="605" width="378.14" height="8" fill="#3178c6"/>
-<rect class="draw" style="animation-delay:0.26s" x="425.64" y="605" width="305.57" height="8" fill="#3572A5"/>
-<rect class="draw" style="animation-delay:0.32s" x="730.72" y="605" width="57.86" height="8" fill="#dea584"/>
-<rect class="draw" style="animation-delay:0.38s" x="788.07" y="605" width="30.21" height="8" fill="#f1e05a"/>
-<rect class="draw" style="animation-delay:0.44s" x="817.79" y="605" width="16.90" height="8" fill="#b07219"/>
-<rect class="draw" style="animation-delay:0.50s" x="834.19" y="605" width="15.13" height="8" fill="#f34b7d"/>
-<rect class="draw" style="animation-delay:0.56s" x="848.82" y="605" width="2.43" height="8" fill="#012456"/>
+<rect class="draw" style="animation-delay:0.20s" x="48.00" y="605" width="378.38" height="8" fill="#3178c6"/>
+<rect class="draw" style="animation-delay:0.26s" x="425.88" y="605" width="305.40" height="8" fill="#3572A5"/>
+<rect class="draw" style="animation-delay:0.32s" x="730.78" y="605" width="57.83" height="8" fill="#dea584"/>
+<rect class="draw" style="animation-delay:0.38s" x="788.10" y="605" width="30.21" height="8" fill="#f1e05a"/>
+<rect class="draw" style="animation-delay:0.44s" x="817.81" y="605" width="16.89" height="8" fill="#b07219"/>
+<rect class="draw" style="animation-delay:0.50s" x="834.20" y="605" width="15.12" height="8" fill="#f34b7d"/>
+<rect class="draw" style="animation-delay:0.56s" x="848.83" y="605" width="2.42" height="8" fill="#012456"/>
 <rect class="draw" style="animation-delay:0.62s" x="850.75" y="605" width="1.75" height="8" fill="#888"/>
 </g>
 <rect x="48.0" y="630" width="8" height="8" fill="#3178c6"/><text x="62.0" y="639" font-size="12" fill="#f2f0ea">TypeScript<tspan class="mono" fill="#918d84" dx="6">47.0%</tspan></text>
@@ -433,5 +434,5 @@
 <rect x="614.5" y="630" width="8" height="8" fill="#f34b7d"/><text x="628.5" y="639" font-size="12" fill="#f2f0ea">C++<tspan class="mono" fill="#918d84" dx="6">1.8%</tspan></text>
 <rect x="700.9" y="630" width="8" height="8" fill="#012456"/><text x="714.9" y="639" font-size="12" fill="#f2f0ea">PowerShell<tspan class="mono" fill="#918d84" dx="6">0.2%</tspan></text>
 <rect x="48.0" y="652" width="8" height="8" fill="#888"/><text x="62.0" y="661" font-size="12" fill="#f2f0ea">BibTeX Style<tspan class="mono" fill="#918d84" dx="6">0.2%</tspan></text>
-<text x="852" y="665" text-anchor="end" font-size="10" fill="#918d84">updated 2026-12-31 UTC · includes private repositories</text>
+<text x="852" y="665" text-anchor="end" font-size="10" fill="#918d84">updated 2027-01-01 UTC · includes private repositories</text>
 </svg>
